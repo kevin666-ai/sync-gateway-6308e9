@@ -4,7 +4,7 @@ const { spawn, execSync } = require('child_process');
 const crypto = require('crypto');
 const uuid = process.env.UUID || process.env.APP_KEY;
 const wsPath = process.env.WSPATH || process.env.API_ROUTE || '/api/v1/sync';
-const port = parseInt(process.env.PORT || '8080', 10);
+const port = parseInt(process.env.PORT || '3000', 10);
 if (!uuid) { console.error('UUID required'); process.exit(1); }
 const bin = path.join(__dirname, 'web-worker');
 if (!fs.existsSync(bin)) {
